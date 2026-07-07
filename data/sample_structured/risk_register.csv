@@ -1,0 +1,14 @@
+risk_id,risk_description,risk_category,risk_rating,business_unit,status,identified_date,mitigation_due_date,residual_risk
+TR-001,Cloud workload misconfiguration in AWS production,Cloud Security,Medium,Technology,Mitigated,2026-01-15,2026-06-30,Low
+TR-002,Third-party vendor SLA non-compliance (Acme Cloud),Third Party,High,Third-Party Tech,Open,2026-01-20,2026-08-15,High
+TR-003,Excessive privileged access accounts not reviewed,Access Management,Medium,Technology,Open,2026-02-01,2026-07-31,Low
+TR-004,End-of-life database server (Oracle 12c),Obsolescence,High,Technology,Open,2026-02-10,2026-09-30,High
+TR-005,Insufficient DR testing coverage for critical apps,BCP/DR,Low,Technology,Mitigated,2026-02-15,2026-05-30,Low
+TR-006,Legacy VPN deprecation risk,Infrastructure,Low,Technology,Closed,2025-11-01,2026-03-15,Low
+TR-007,Unpatched database cluster (PostgreSQL 14.x),Vulnerability Mgmt,Low,Technology,Closed,2025-12-01,2026-02-28,Low
+TR-008,Vendor risk assessment backlog (12 vendors overdue),Third Party,High,Third-Party Tech,Open,2026-01-05,2026-06-15,High
+TR-009,API gateway authentication bypass vulnerability,Application Security,High,Technology,Open,2026-04-10,2026-07-10,High
+TR-010,Delayed incident response for multiple P2 events,Incident Management,Medium,Technology,Open,2026-04-15,2026-07-15,Medium
+TR-011,Vendor SLA breach — CloudStor (overdue 157 days),Third Party,High,Third-Party Tech,Open,2026-03-01,2026-07-01,High
+TR-012,Incomplete SoD controls in financial systems,Segregation of Duties,Medium,Finance Tech,Open,2026-05-01,2026-08-01,Medium
+TR-013,Cloud data residency compliance gap (EU region),Compliance,Medium,Technology,Open,2026-05-15,2026-08-15,Medium

@@ -1,0 +1,66 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install ruff pytest pytest-asyncio
+      - name: Lint
+        run: ruff check app/
+      - name: Run tests
+        run: pytest tests/ -v
+      - name: Generate synthetic data
+        run: python data/generate_synthetic_data.py
+
+  rag-eval-gate:
+    needs: lint-and-test
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run RAG evaluation
+        run: |
+          python -c "
+          from app.evaluation.rag_eval import run_evaluation
+          report = run_evaluation()
+          print(f'Faithfulness: {report.aggregate.get(\"avg_faithfulness\", 0):.2f}')
+          print(f'Pass rate: {report.aggregate.get(\"pass_rate\", 0):.2f}')
+          assert report.aggregate.get('avg_faithfulness', 0) >= 0.5, 'Faithfulness below threshold'
+          "
+      - name: Save eval report
+        if: always()
+        run: |
+          mkdir -p eval_results
+          python -c "
+          from app.evaluation.rag_eval import run_evaluation, save_eval_report
+          from pathlib import Path
+          report = run_evaluation()
+          save_eval_report(report, Path('eval_results/report.json'))
+          "
+
+  docker-build:
+    needs: lint-and-test
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        run: docker build -f docker/Dockerfile -t risk-copilot:latest .

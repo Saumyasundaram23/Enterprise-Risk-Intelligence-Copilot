@@ -1,0 +1,13 @@
+control_id,control_name,business_unit,test_date,result,finding,severity,remediation_status
+CTL-001,Quarterly Access Review,Technology,2026-03-15,Pass,All accounts reviewed within SLA,None,Complete
+CTL-002,Quarterly Access Review,Finance Tech,2026-03-20,Fail,8 privileged accounts not reviewed,High,In Progress
+CTL-003,Change Management Approval,Technology,2026-04-01,Fail,15% of changes lacked CAB approval,Medium,Open
+CTL-004,Vendor Risk Assessment,Third-Party Tech,2026-04-05,Fail,12 vendors past due assessment date,High,Open
+CTL-005,DR Test Execution,Technology,2026-04-10,Pass,Quarterly tabletop completed successfully,None,Complete
+CTL-006,Patch Management Compliance,Technology,2026-04-12,Pass,98% of systems within patch SLA,None,Complete
+CTL-007,Incident Response Drill,Technology,2026-04-20,Fail,Containment SLA missed for simulated P2,Medium,Open
+CTL-008,Encryption at Rest Verification,Technology,2026-04-25,Pass,All production data stores encrypted,None,Complete
+CTL-009,Firewall Rule Review,Technology,2026-05-01,Pass,All rules reviewed and justified,None,Complete
+CTL-010,SoD Conflict Analysis,Finance Tech,2026-05-05,Fail,3 unresolved SoD conflicts,High,Open
+CTL-011,Secrets Rotation Audit,Technology,2026-05-10,Pass,Service account secrets rotated on schedule,None,Complete
+CTL-012,MFA Compliance Check,Technology,2026-05-15,Pass,99.2% of accounts MFA-enabled,None,Complete

@@ -1,0 +1,11 @@
+vendor_name,sla_metric,threshold,actual,overdue_days,risk_rating,business_unit,remediation_status
+Acme Cloud,Availability,99.50%,98.90%,45,High,Third-Party Tech,In Progress
+CloudStor Inc,Data Recovery RTO,4 hours,8 hours,157,High,Third-Party Tech,Not Started
+DataStream Corp,Incident Response P1,1 hour,2.5 hours,30,Medium,Third-Party Tech,In Progress
+SecureNet Ltd,Availability,99.00%,98.50%,22,Medium,Technology,In Progress
+InfoVault,Security Patch SLA,30 days,60 days,15,Low,Technology,In Progress
+NetGuard,Incident Notification,4 hours,6 hours,12,Low,Finance Tech,Resolved
+Acme Cloud,Incident Response P2,4 hours,24 hours,90,High,Third-Party Tech,In Progress
+CloudStor Inc,Availability,99.50%,97.20%,200,High,Third-Party Tech,Not Started
+DataStream Corp,Data Recovery RPO,1 hour,4 hours,60,Medium,Third-Party Tech,In Progress
+GlobalHost,Security Audit Compliance,Quarterly,6 months overdue,180,High,Technology,Not Started

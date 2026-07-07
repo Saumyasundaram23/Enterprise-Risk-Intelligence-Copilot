@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-07-07T00:00:00Z",
+  "documents": [
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_policies\\technology_risk_policy.md",
+      "type": "policy"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_policies\\vendor_risk_policy.md",
+      "type": "policy"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_policies\\access_control_policy.md",
+      "type": "policy"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_policies\\incident_management_policy.md",
+      "type": "policy"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_risk_reports\\etra_q1_2026.md",
+      "type": "risk_report"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_risk_reports\\etra_q2_2026.md",
+      "type": "risk_report"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_structured\\risk_register.csv",
+      "type": "structured_data"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_structured\\control_testing_results.csv",
+      "type": "structured_data"
+    },
+    {
+      "file": "D:\\Projects\\Enterprise Risk Intelligence Copilot\\enterprise-risk-ai-copilot\\data\\sample_structured\\vendor_sla_exceptions.csv",
+      "type": "structured_data"
+    }
+  ]
+}
